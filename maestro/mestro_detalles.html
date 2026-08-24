@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/maestro/iconos-3.css">
+        <link rel="stylesheet" href="/maestro/normalize.css">
+        <link rel="stylesheet" href="/maestro/style-detalle.css">
+        <title>Detalles</title>
+    </head>
+
+    <body>
+        <header class="encabezado-detalle">
+            <img src="/logo/LOGO-NUEVO.jpg" class="logo">
+            <h3>Inventario de Equipos Web</h3>
+        </div>
+    </header>
+    <main>
+        <div class="otro">
+            <section class="arriba-detalle">
+                <div class="Titulo-detalle">
+                    <a href="/index.html"><i
+                            class="tabler--arrow-narrow-left "></i>volver</a>
+                    <h1 id="ver-nombre-equipo">
+                        <div class="vic"></div>
+                    </h1>
+                    <h2 id="ver-tipo-equipo">
+                        <div></div>
+                    </h2>
+                </div>
+                <div class="edit">
+                        <section class="editar">
+                            <button class="edi" id="btn-editar">
+                                <i class="ic--baseline-edit"></i> Editar
+                                Detalles
+                            </button>
+                            <button class="edi" id="btn-cancelar-edicion"
+                                style="display:none; background-color:#e2e8f0; color:#18375c;">✕
+                                Cancelar
+                            </button>
+                            <button class="elimi" id="eliminar"
+                                onclick="eliminarEquipo()">
+                                <i class="mdi--bin"></i> Eliminar Equipo
+                            </button>
+                            <button class="exp" id="exportar_excel" onclick="exportarExcel()">
+                                <i class="ic--baseline-file-download"></i>
+                                Exportar
+                            </button>
+                        </section>
+                    </div>
+                </section>
+                <div class="tres">
+                    <section class="general-info">
+                        <div class="titulo-info-detalle">
+                            <h2>Informacion General</h2>
+                        </div>
+                        <div class="content-info-detalle">
+                            <div class="fila-detalle"><span
+                                    class="label-det">Numero Serial</span> <span
+                                    id="ver-serial"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Garantia</span> <span
+                                    id="ver-garantia"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Fecha de Compra</span>
+                                <span id="ver-fecha"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Costo de Compra</span>
+                                <span id="ver-costo"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Modelo</span> <span
+                                    id="ver-modelo"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Marca</span> <span
+                                    id="ver-marca"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Activo Fijo</span> <span
+                                    id="ver-activo"></span></div>
+                        </div>
+                    </section>
+                    <section class="Especificaciones">
+                        <div class="titulo-info-especifi">
+                            <h2>Especificaciones</h2>
+                        </div>
+                        <div class="content-especifi">
+                            <div class="fila-detalle"><span
+                                    class="label-det">Procesador</span> <span
+                                    id="ver-procesador"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Memoria Ram</span> <span
+                                    id="ver-ram"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Almacenamiento</span>
+                                <span id="ver-almacenamiento"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Sistema Operativo</span>
+                                <span id="ver-so"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Monitor/Display</span>
+                                <span id="ver-monitor"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Licencia Windows</span>
+                                <span id="ver-wind"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Licencia Office</span>
+                                <span id="ver-office"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">IPv4</span> <span
+                                    id="ver-ipv4"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">IPv6</span> <span
+                                    id="ver-ipv6"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">MAC</span> <span
+                                    id="ver-mac"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Targeta Red</span> <span
+                                    id="ver-red"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Targeta Sonido</span>
+                                <span id="ver-sonido"></span></div>
+                        </div>
+                    </section>
+                    <section class="Asigando">
+                        <div class="titulo-asigna">
+                            <h2>Asignado</h2>
+                        </div>
+                        <div class="usuario-pf">
+                            <a><i
+                                    class="material-symbols--account-circle"></i></a>
+                            <h2 id="ver-usuario"></h2>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Cargo</span> <span
+                                    id="ver-cargo"></span></div>
+                            <div class="fila-detalle"><span
+                                    class="label-det">Area</span> <span
+                                    id="ver-area"></span></div>
+                        </div>
+                    </section>
+                </div>
+                <!--
+                <section class="historial">
+                    <div class="titulo-histo-mante">
+                        <h2>Historial de Mantenimiento</h2>
+                    </div>
+                    <div class="tabla-mantenimiento">
+                        <table>
+                            <thead class="head">
+                                <tr>
+                                    <th>Fecha</th>
+                                    <th>Tipo de Servicio</th>
+                                    <th>Realizado por</th>
+                                    <th>Descripcion</th>
+                                    <th>costo</th>
+                                </tr>
+                            </thead>
+                            <tbody class="body">
+                                <tr>
+                                    <td><label class="date">15 junio
+                                            2025</label></td>
+                                    <td><label class="deco">Actualizar
+                                            Software</label></td>
+                                    <td><label
+                                            class="name">Natanael</label></td>
+                                    <td><label class="description">Pide
+                                            actualizar</label></td>
+                                    <td><label
+                                            class="money">$15.000</label></td>
+                                </tr>
+                                <tr>
+                                    <td><label class="date">16 enero
+                                            2026</label></td>
+                                    <td><label
+                                            class="deco1">Reparacion</label></td>
+                                    <td><label class="name">Brayan
+                                            Sanchez</label></td>
+                                    <td><label class="description">casi no
+                                            imprime</label></td>
+                                    <td><label
+                                            class="money">$190.000</label></td>
+                                </tr>
+                            </tbody>
+                            <tfoot class="foot">
+                                <tr>
+                                    <td colspan="5" class="ver-historial">
+                                        <button id="btn-historial-completo"><a id="link-historial">Ver historial completo</a></button>
+                                    </td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </section>
+                -->
+                <!--
+                <section class="auditoria">
+                    <div class="titulo-audi">
+                        <h2>Registro de Auditoria</h2>
+                    </div>
+                    <div class="tabla-audi">
+                        <table>
+                            <thead class="encabezado">
+                                <tr>
+                                    <th>Fecha y Hora</th>
+                                    <th>Usuario</th>
+                                    <th>Accion</th>
+                                    <th>Campo Modificado</th>
+                                    <th>Valor Anterior</th>
+                                    <th>Valor Nuevo</th>
+                                </tr>
+                            </thead>
+                            <tbody class="cuerpo">
+                                <tr>
+                                    <td>8:34 AM, 7 Junio 2025</td>
+                                    <td>Brayan Sanchez </td>
+                                    <td>borrar temporales</td>
+                                    <td>mejorar el rendimiento</td>
+                                    <td>Esta relento para abrir el SIHOS</td>
+                                    <td>Mejoro un poco el rendimineto del
+                                        Equipo</td>
+                                </tr>
+                                <tr>
+                                    <td>10:11 AM, 9 Mayo 2026</td>
+                                    <td>Victor Petro </td>
+                                    <td>Arreglar un disco duro</td>
+                                    <td>entrar al windows</td>
+                                    <td>no deja entrar al windows y tiene
+                                        pantalla azul</td>
+                                    <td>poder entrar al windows</td>
+                                </tr>
+                                <tr>
+                                    <td>10:11 AM, 9 Mayo 2026</td>
+                                    <td>Victor Petro </td>
+                                    <td>Arreglar un disco duro</td>
+                                    <td>entrar al windows</td>
+                                    <td>no deja entrar al windows y tiene
+                                        pantalla azul</td>
+                                    <td>poder entrar al windows</td>
+                                </tr>
+                                <tr>
+                                    <td>10:11 AM, 9 Mayo 2026</td>
+                                    <td>Victor Petro </td>
+                                    <td>Arreglar un disco duro</td>
+                                    <td>entrar al windows</td>
+                                    <td>no deja entrar al windows y tiene
+                                        pantalla azul</td>
+                                    <td>poder entrar al windows</td>
+                                </tr>
+                                <tr>
+                                    <td>10:11 AM, 9 Mayo 2026</td>
+                                    <td>Victor Petro </td>
+                                    <td>Arreglar un disco duro</td>
+                                    <td>entrar al windows</td>
+                                    <td>no deja entrar al windows y tiene
+                                        pantalla azul</td>
+                                    <td>poder entrar al windows</td>
+                                </tr>
+                                <tr>
+                                    <td>10:11 AM, 9 Mayo 2026</td>
+                                    <td>Victor Petro </td>
+                                    <td>Arreglar un disco duro</td>
+                                    <td>entrar al windows</td>
+                                    <td>no deja entrar al windows y tiene
+                                        pantalla azul</td>
+                                    <td>poder entrar al windows</td>
+                                </tr>
+                                <tr>
+                                    <td>10:11 AM, 9 Mayo 2026</td>
+                                    <td>Victor Petro </td>
+                                    <td>Arreglar un disco duro</td>
+                                    <td>entrar al windows</td>
+                                    <td>no deja entrar al windows y tiene
+                                        pantalla azul</td>
+                                    <td>poder entrar al windows</td>
+                                </tr>
+                                <tr>
+                                    <td>10:11 AM, 9 Mayo 2026</td>
+                                    <td>Victor Petro </td>
+                                    <td>Arreglar un disco duro</td>
+                                    <td>entrar al windows</td>
+                                    <td>no deja entrar al windows y tiene
+                                        pantalla azul</td>
+                                    <td>poder entrar al windows</td>
+                                </tr>
+                                <tr>
+                                    <td>10:11 AM, 9 Mayo 2026</td>
+                                    <td>Victor Petro </td>
+                                    <td>Arreglar un disco duro</td>
+                                    <td>entrar al windows</td>
+                                    <td>no deja entrar al windows y tiene
+                                        pantalla azul</td>
+                                    <td>poder entrar al windows</td>
+                                </tr>
+                                <tr>
+                                    <td>10:11 AM, 9 Mayo 2026</td>
+                                    <td>Victor Petro </td>
+                                    <td>Arreglar un disco duro</td>
+                                    <td>entrar al windows</td>
+                                    <td>no deja entrar al windows y tiene
+                                        pantalla azul</td>
+                                    <td>poder entrar al windows</td>
+                                </tr>
+                            </tbody>
+                            <tfoot class="pies">
+                                <tr class="uno">
+                                    <td colspan="10" class="pag-container">
+                                        <div class="flex-wrapper">
+                                            <div class="vis">
+                                                <label>1</label>-<label>10</label>
+                                                de <label>50</label>
+                                            </div>
+                                            <div class="pag">
+                                                <a h="#"><button><</button></a>
+                                                <a h="#"><button>1</button></a>
+                                                <a h="#"><button>2</button></a>
+                                                <a h="#"><button>3</button></a>
+                                                <a h="#"><button>></button></a>
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </section>
+                -->
+            </div>
+        </main>
+        <script src="/maestro/detalle.js"></script>
+        <script src="/maestro/eliminar.js"></script>
+    </body>
+
+</html>

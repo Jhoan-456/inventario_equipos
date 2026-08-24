@@ -1,0 +1,234 @@
+:root {
+    --color-1: #ffffff;
+    --color-2: hsl(61, 100%, 52%);
+    --color-3: #dddddd;
+    --color-3-2: #f3f3f3;
+    --color-4: #00000011;
+    --color-5: #7aff52;
+    --color-6: #ff4b4b;
+    --color-7: #ff7e28;
+    --color-8-baby: #9BA4B5;
+    --color-san-azul: #18375C;
+    --color-san-azul-light: #3f6291;
+    --color-san-azul-dark: #0D263D;
+    --color-san-azul-med: #7694b8;
+    --color-san-azul-clar: #1A3E68;
+    --color-san-azul-1: #3bc8ff;
+    --color-san-azul-2: #93e0ff1f;
+    --color-san-verde: #6c9700;
+    --color-san-verde-2: #7cae00;
+    --color-san-verde-2-1: #9edc01;
+    --color-san-verde-2-opa: #a8db271c;
+    --color-san-boni: #d0ecff;
+    --color-san-boni-2: #d4eeff;
+    --color-san-boni-3: #e2f3ff;
+}
+
+/*el fondo de toda la pagina*/
+body {
+    background-color: #F2F2F2;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+.logo {
+    width: 16.625rem;
+    height: 6.1875rem;
+}
+.encabezado-detalle {
+    display: flex;
+    /* El logo a la izquierda y el título a la derecha */
+    align-items: center;
+    /* Centra verticalmente el texto con el logo */
+    padding: 0.625rem 1.25rem;
+    margin-bottom: 5rem;
+    justify-content: space-between;
+    background-color: var(--color-1);
+    border-bottom: 0.1rem solid #dedede;
+    color: var(--color-san-azul);
+    /* ESTO crea el espacio "arriba" de la tabla */
+}
+
+.encabezado-detalle h3 {
+    margin: 0;
+    /* Quitamos márgenes por defecto para que no se mueva */
+    color: #18375C;
+    /* El color exacto que muestra tu inspector */
+    font-family: 'Inter', sans-serif;
+    flex-grow: 1;
+    /* Ayuda a empujar el contenido */
+    text-align: center;
+    /* ESTO centra el texto en el espacio sobrante */
+    margin-right: 20rem;
+    /* Aumenta este número para moverlo más a la izquierda */
+    margin-top: -0.625rem;
+    /* Esto lo sube un poco respecto al logo */
+    flex-grow: 1;
+    /* Ocupa el espacio disponible */
+}
+.vol a{
+    text-decoration: none;
+    margin-left: 20rem;
+    color: var(--color-san-verde);
+    background-color: var(--color-san-verde-2-opa);
+    font-weight: 600;
+    border-radius: 5rem;
+    padding: 0.5rem;
+}
+.vol a:hover{
+    color: var(--color-san-verde-2-1);
+}
+.vol a:focus{
+    color: var(--color-san-verde-2-1);
+}
+.tabler--arrow-narrow-left {
+    margin-right: -0.1rem;
+    /* Esto separa la flecha del texto */
+    vertical-align: middle;
+    /* Alinea la flecha con el texto */
+    background-color: var(--color-san-verde-2);
+}
+.historial {
+    margin-left: 20rem;
+}
+
+table {
+    font-weight: 500;
+    margin-top: 2rem;
+    /* Esto separa la tabla de lo que esté arriba */
+    margin-left: -1rem;
+    justify-content: center;
+
+}
+
+td,
+th {
+    padding: 0.6rem 0.4rem;
+}
+
+.body tr {
+    border-radius: 0.8rem;
+    border-bottom: 0.1rem solid var(--color-3);
+    border-top: 0.1rem solid var(--color-3);
+    padding: 1rem;
+}
+
+.head tr,
+.body tr {
+    display: grid;
+    grid-template-columns: 6rem 12rem 14rem 1fr 10rem;
+    align-items: center;
+}
+
+.historial table {
+    border-collapse: separate;
+    border-spacing: 0 1rem;
+    border: 0.1rem solid var(--color-3);
+    border-radius: 2rem;
+}
+
+.historial th {
+    color: var(--color-san-azul-med);
+}
+
+.body tr {
+    background-color: var(--color-1);
+    border-radius: 0.1rem;
+    padding-bottom: 0.8rem;
+    padding-top: 0.8rem;
+}
+
+.foot button {
+    border: none;
+    background-color: var(--color-san-azul-dark);
+    all: unset;
+    display: flex;
+    margin-left: 20rem;
+    color: var(--color-san-verde-2);
+    font-weight: 500;
+}
+
+.foot a {
+    color: var(--color-san-verde-2);
+    text-decoration: none;
+}
+
+.foot button:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.body .deco {
+    background-color: var(--color-san-azul-2);
+    font-weight: 600;
+    color: var(--color-san-azul-1);
+    border-radius: 2rem;
+    padding: 0.4rem;
+    margin-left: 1rem;
+}
+
+.body .deco1 {
+    background-color: var(--color-san-verde-2-opa);
+    font-weight: 600;
+    color: var(--color-san-verde-2);
+    border-radius: 2rem;
+    padding: 0.4rem;
+    margin-left: 1rem;
+}
+
+.body .name {
+    margin-left: 3rem;
+}
+
+.body .money {
+    margin-left: 4rem;
+}
+
+.body .description {
+    color: var(--color-san-azul-med);
+}
+
+.pag-container {
+    padding: 0.625rem 1.25rem;
+}
+
+.flex-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    /* Empuja todo a la derecha */
+    align-items: center;
+    /* Alinea verticalmente */
+    gap: 5rem;
+    /* Espacio entre texto y botones */
+    white-space: nowrap;
+    /* Evita que el texto "1-10 de 50" se vea vertical */
+}
+
+/* Mantenemos tus botones en línea */
+.pag {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.pag button {
+    cursor: pointer;
+    border: none;
+    background-color: #eaebeb;
+    color: var(--color-san-azul);
+    border-radius: 1rem;
+    font-weight: 700;
+    padding: 0.5rem 0.8rem;
+    font-size: 1rem;
+}
+
+.pag button:hover {
+    transition: all 0.3s ease;
+    background-color: #79d9ff;
+    color: #0D263D;
+}
+
+.pag button:focus {
+    background-color: #6cd5ff;
+    color: #18375C;
+}
+
+/*parte de la tabla termina*/

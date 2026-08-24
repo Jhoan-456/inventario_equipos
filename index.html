@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="Style.css">
+        <link rel="stylesheet" href="normalize.css">
+        <link rel="stylesheet" href="iconos.css">
+        <title>Main</title>
+    </head>
+
+    <body>
+        <header class="encabezado">
+            <img src="/logo/LOGO-NUEVO.jpg" class="logo">
+            <h3>Inventario de Equipos Web</h3>
+            <div class="usua">
+            </header>
+            <main>
+                <section class="arr">
+                    <div class="Titulo"><!-- Seccion del titulo -->
+                        <h1>INVENTARIO DE EQUIPOS</h1>
+                        <p>La manera definitiva de gestionar y optimizar su
+                            inventario de hardware.</p>
+                    </div>
+                    <div class="metris_boss">
+                        <section class="metricas"
+                            title="Equipos que estan disponibles en el inventario">
+                            <h2>Disponibles</h2>
+                            <p id="disponibles"></p>
+                        </section>
+                        <section class="metricas2"
+                            title="Personas que estan asignadas a un equipo en un area">
+                            <h2>Asignados</h2>
+                            <p id="asigandos"></p>
+                        </section>
+                        <section class="metricas3"
+                            title="Total cargados en el inventario">
+                            <h2>Total cargados</h2>
+                            <p id="total"></p>
+                        </section>
+                    </div>
+                </section>
+                <!-- Seccion del input (buscador) -->
+                <section class="buscar">
+                    <div class="buscar_añadir">
+                        <input type="text" id="buscador"
+                            placeholder="buscar por modelo , nombre o area">
+                        <button id="aña">
+                            <a href="/anadir/Anadir_Equipos.html"><i
+                                    class="line-md--plus"></i><strong>Añadir
+                                    Equipo</strong></a>
+                        </button>
+                    </div>
+                    <div class="seleccionar">
+                        <button id="todos"><strong>Mostrar todos los
+                                items</strong></button>
+                        <div class="ex">
+                            <label for="expi" class="nombre">Estado</label>
+                            <select name="expi" id="expi">
+                                <option value="Activa" selected>Activa</option>
+                                <option value="Exp" selected>Expirada</option>
+                                <option value="Exp_pr" selected>Expira
+                                    pronto</option>
+                                <option value="none" selected>nada</option>
+                            </select>
+                        </div>
+                        <div class="ex">
+                            <label for="categoria"
+                                class="nombre">Categoría</label>
+                            <select name="categoria" id="categoria_equipo">
+                                <option value="PCP" selected>Portatiles</option>
+                                <option value="PC" selected>Escritorio</option>
+                                <option value="PCT" selected>Todo en
+                                    uno</option>
+                                <option value="TABLE" selected>Tablets</option>
+                                <option value="MOBILE" selected>Telefonos
+                                    moviles</option>
+                                <option value="PRINT"
+                                    selected>Impresoras</option>
+                                <option value="none" selected>nada</option>
+                            </select>
+                        </div>
+                        <div class="ex">
+                            <label for="status"
+                                class="nombre">Disponibilidad</label>
+                            <select name="status" id="estatus_equipo">
+                                <option value="en_uso" selected>En uso</option>
+                                <option value="dispo"
+                                    selected>Disponible</option>
+                                <option value="Obso" selected>Obsoleto</option>
+                                <option value="en_rem" selected>En
+                                    remplazo</option>
+                                <option value="Mante"
+                                    selected>Mantenimiento</option>
+                                <option value="Gara" selected>Garantia</option>
+                                <option value="none" selected>nada</option>
+                            </select>
+                        </div>
+                        <div class="ex">
+                            <label for="filtrar-datos"
+                                class="nombre">Mostrar</label>
+                            <select name="filtrar-datos" id="filtro">
+                                <option value="minimo">10</option>
+                                <option value="ante-minimo">20</option>
+                                <option value="medio">30</option>
+                                <option value="ante-medio">40</option>
+                                <option value="maximo">50</option>
+                            </select>
+                        </div>
+                    </div>
+                </section>
+                <section>
+                    <div class="barra-acciones" id="barra-acciones">
+                        <span id="contador-seleccionados">0 seleccionados</span>
+                        <select id="accion-masiva">
+                            <option value>-- Acción --</option>
+                            <option value="eliminar">🗑️ Eliminar</option>
+                        </select>
+                        <button id="btn-aplicar-accion">Aplicar</button>
+                        <button id="btn-cancelar-seleccion">✕ Cancelar</button>
+                    </div>
+                </section>
+                <!-- Tabla de inventario de equipos -->
+                <section class="tabla">
+                    <table class="tablero">
+                        <thead class="encabezado-tabla">
+                            <!-- Encabezado opcional -->
+                            <tr>
+                                <th width="0.5%"><input type="checkbox"
+                                        id="selectAll">
+                                </select></th>
+                            <th class="nombre_dispo">NOMBRE DEL DISPOSITIVO</th>
+                            <th>GARANTIA</th>
+                            <th>AREA</th>
+                            <th>USUARIO</th>
+                            <th>CARGO</th>
+                            <th>DISPONIBILIDAD</th>
+                            <th>TIPO DE DISPOSITIVO</th>
+                            <th>Detalles</th>
+                        </tr>
+                    </thead>
+                    <tbody class="principal-tabla" id="cuerpo-tabla">
+                    </tbody>
+                    <tfoot class="pies">
+                        <tr class="uno">
+                            <td colspan="10" class="pag-container">
+                                <div class="flex-wrapper">
+                                    <div class="vis">
+                                        <label
+                                            class="rango-inicio">1</label>-<label
+                                            class="rango-fin">10</label> de
+                                        <label
+                                            class="total-datos">50</label>
+                                    </div>
+                                    <div class="pag" id="paginacion-dinamica">
+                                        <a #><button class="btn-pag"
+                                                data-page="atras"><</button></a>
+                                        <a #><button class="btn-pag"
+                                                data-page="adelante">></button></a>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+        </main>
+        <script src="/script.js"></script>
+        <script src="/targetas.js"></script>
+        <script src="/numeros_dinamicos.js"></script>
+        <script src="/datos_dinamicos.js"></script>
+    </body>
+
+</html>

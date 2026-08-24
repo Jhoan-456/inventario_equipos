@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles-anadir.css">
+        <link rel="stylesheet" href="iconos-2.css">
+        <link rel="stylesheet" href="normalize.css">
+        <link rel="stylesheet" href="/Style.css">
+        <title>Añadir Nuevo Equipo</title>
+    </head>
+
+    <body>
+        <header class="encabezado-añadir">
+            <img src="/logo/LOGO-NUEVO.jpg" class="logo">
+            <h3>Inventario de Equipos Web</h3>
+            <div class="usuario">
+            </div>
+        </header>
+        <main>
+            <section class="arriba">
+                <div class="Titulo-añadir">
+                    <a href="/index.html" class="volver"><i
+                            class="material-symbols--arrow-left-alt"></i>volver
+                        al inicio</a>
+                    <h1>AÑADIR NUEVO EQUIPO</h1>
+                    <p>Ingrese los datelles del nuevo equipo para el
+                        inventario</p>
+                </div>
+                <div class="añadir-boss">
+                    <section class="cancelar">
+                        <button>cancelar</button>
+                    </section>
+                    <section class="guardar-equipo">
+                        <button class="btn-guardar-equipo"
+                            id="btn-guardar-equipo"><i
+                                class="ic--baseline-save"></i>Guardar
+                            Equipo</button>
+                    </section>
+                </div>
+            </section>
+            <div class="info-asig-content">
+                <section class="Informacion-general">
+                    <!--SECCION DE LA INFORMACION GENERAL-->
+                    <div class="info">
+                        <h2><span
+                                class="mingcute--information-line"></span>Informacion
+                            General</h2>
+                    </div>
+                    <div class="content-info">
+                        <div class="primera-columna-info columna-info">
+                            <!--PRIMERA COLUMNA DE LA INFORMACION GENERAL-->
+                            <label for="nombre-equipo">Nombre del Equipo</label>
+                            <input type="text" id="nombre-equipo"
+                                placeholder="Ej.PC100" required>
+                            <label for="numero-serie">Numero de Serie</label>
+                            <input type="text" id="numero-serie"
+                                placeholder="Ej.C02XY82J9K" required>
+                            <label for="Estado-garantia">Estado de
+                                Garantia</label>
+                            <select name="est-garan" id="Estado-garantia"
+                                required>Seleccione estado
+                                <option value="Activa">Activa</option>
+                                <option value="Expira pronto">Expira
+                                    pronto</option>
+                                <option value="Expirada">Expirada</option>
+                            </select>
+                            <label for="Activo-fijo">Activo Fijo del
+                                Equipo</label>
+                            <input type="number" id="Activo-fijo"
+                                placeholder="4580" required>
+                            <label for="marca">Marca</label>
+                            <input type="text" id="marca" placeholder="HP"
+                                required>
+                        </div>
+                        <div class="segunda-columna-info columna-info">
+                            <!--SEGUNDA COLUMNA DE LA INFORMACION GENERAL-->
+                            <label for="Modelo">Modelo</label>
+                            <input type="text" id="Modelo"
+                                placeholder="Ej.DS-530II" required>
+                            <label for="Fecha-compra">Fecha de
+                                Instalacion</label>
+                            <input type="date" id="Fecha-compra">
+                            <label for="costo">Costo de Compra ($)</label>
+                            <input type="text" id="costo" placeholder="0.00"
+                                required>
+                            <label for="disponibilidad">Disponibilidad</label>
+                            <select name="disponibilidad" id="Disponibilidad"
+                                required>Seleccione estado
+                                <option value="En uso">En uso</option>
+                                <option value="Disponible">Disponible</option>
+                                <option value="Obsoleto">Obsoleto</option>
+                                <option value="En remplazo">En remplazo</option>
+                                <option
+                                    value="Mantenimiento">Mantenimiento</option>
+                                <option value="Garantia">Garantia</option>
+                            </select>
+                            <label for="tipo_equipo" class="nombre">Tipo de
+                                Equipo</label>
+                            <select name="status" id="tipo_equipo">
+                                <option value="Portatiles"
+                                    selected>Portatiles</option>
+                                <option value="Escritorio"
+                                    selected>Escritorio</option>
+                                <option value="Todo en uno" selected>Todo en
+                                    uno</option>
+                                <option value="Tablets"
+                                    selected>Tablets</option>
+                                <option value="Telefonos moviles"
+                                    selected>Telefonos moviles</option>
+                                <option value="Impresoras"
+                                    selected>Impresoras</option>
+                            </select>
+                        </div>
+                    </div>
+                </section>
+                <section class="Asig-inicial">
+                    <div class="Titulo-asignacion">
+                        <h2><i class="ic--baseline-person-pin"></i>Asignacion
+                            Inicial</h2>
+                    </div>
+                    <div class="primer-columna-asig columna-asigna">
+                        <label for="Usuario">Usuario Asignado</label>
+                        <input type="text" id="Usuario"
+                            placeholder="Ej. Brayan Sanchez" required>
+                        <label for="Area">Area</label>
+                        <input type="text" id="Area"
+                            placeholder="Ej. Vacunacion" required>
+                        <label for="Cargo">Cargo</label>
+                        <input type="text" id="Cargo" placeholder="Ej. Jefe"
+                            required>
+                    </div>
+                </section>
+            </div>
+            <section class="Especificaciones-tecnicas">
+                <!-- SECCION DE LA ESPECIFICACIONES TECNICAS-->
+                <div class="especifi">
+                    <h2><i class="ic--baseline-memory"></i>Especificaciones
+                        Tecnicas</h2>
+                </div>
+                <div class="content-espe">
+                    <div class="primera-columna-especi columna-espe">
+                        <!--PRIMERA COLUMNA DE LA ESPECIFICACIONES-->
+                        <label for="CPU">Procesador</label>
+                        <input type="text" id="CPU"
+                            placeholder="Ej.Ryzen 7 5700g" required>
+                        <label for="disco">Almacenamiento</label>
+                        <input type="text" id="disco"
+                            placeholder="Ej. 500GB"
+                            required>
+                        <label for="panta">Pantalla/disply</label>
+                        <input type="text" id="panta" placeholder="Ej. LG"
+                            required>
+                        <label for="Licen-win">Licencia de Windows</label>
+                        <input type="text" id="Licen-win"
+                            placeholder="Ej. Windows 10 home" required>
+                    </div>
+                    <div class="segunda-columna-especi columna-espe">
+                        <!--SEGUNDA COLUMNA DE LA ESPECIFICACIONES-->
+                        <label for="Ram">Memoria Ram</label>
+                        <input type="text" id="Ram" placeholder="Ej. 4 GB"
+                            required>
+                        <label for="s.o">Sistema operativo</label>
+                        <input type="text" id="s.o" placeholder="Ej. windows 10"
+                            required>
+                        <label for="ipv4">Ipv4</label>
+                        <input type="text" id="IPV4"
+                            placeholder="Ej. 192.168.1.256" required>
+                        <label for="ipv6">Ipv6</label>
+                        <input type="text" id="IPV6"
+                            placeholder="Ej. 2001:db8:85a3::8a2e:370:7334"
+                            required>
+                    </div>
+                    <div class="tercera-columna-especi columna-espe">
+                        <label for="mac">MAC</label>
+                        <input type="text" id="mac"
+                            placeholder="Ej. 98:3B:23:7B" required>
+                        <label for="Licen-offi">Licencia de Office</label>
+                        <input type="text" id="Licen-offi"
+                            placeholder="Ej. Office 2016" required>
+                        <label for="Target-red">Targeta de Red</label>
+                        <input type="text" id="Target-red"
+                            placeholder="Ej.TP-Link Archer TX50E" required>
+                        <label for="Target-sound">Targeta de Sonido</label>
+                        <input type="text" id="Target-sound"
+                            placeholder="Ej.Creative Sound BlasterX AE-5 Plus"
+                            required>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <script src="/anadir/anadir.js"></script>
+        <script
+            src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    </body>
+
+</html>

@@ -1,0 +1,655 @@
+:root {
+  --color-1: #fafafa;
+  --color-2: hsl(61, 100%, 52%);
+  --color-3: #c9c9c9;
+  --color-3-2: #ebebeb;
+  --color-3-2-1: #8e9aaf;
+  --color-4: #000000;
+  --color-5: #7aff52;
+  --color-6: #ff4b4b;
+  --color-7: #ff7e28;
+  --color-8-baby: #9ba4b5;
+  --color-san-azul: #18375c;
+  --color-san-azul-med: #476a94;
+  --color-san-azul-claro: #80b9ff;
+  --color-san-azul-clar: #3791ff;
+  --color-san-verde: #8ebb1f;
+  --color-san-verde-2: #a8db27;
+  --color-san-boni: #d0ecff;
+  --color-san-boni-2: #d4eeff;
+  --color-san-boni-3: #e2f3ff;
+
+  --lenano: 8px;
+  --lnormal: 16px;
+  --lmediano: 32px;
+  --lgrando: 64px;
+}
+
+/* =============================================
+   BASE
+   ============================================= */
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+  background-color: #f1f6ff;
+  margin: 0;
+  padding: 0;
+}
+
+/* =============================================
+   ENCABEZADO
+   ============================================= */
+.encabezado-añadir {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  padding: 1.2rem 2rem;
+  background-color: var(--color-1);
+  border-bottom: 0.1rem solid #e7e7e7;
+  margin-bottom: 3rem;
+}
+
+/* DESPUÉS - pon esto */
+.encabezado-añadir h3 {
+  color: var(--color-san-azul);
+  margin: 0;
+  flex: 1;
+  text-align: center;
+  font-size: 1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 1rem;
+}
+.usuario {
+  padding-top: 0;
+}
+
+.usuario a button {
+  appearance: none;
+  border-radius: 10rem;
+  background-color: var(--color-3-2);
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  outline: none;
+  display: flex;
+  align-items: center;
+}
+
+.usuario i {
+  background-color: var(--color-3-2-1);
+  padding: 0.2rem;
+}
+
+.usuario a button:hover {
+  transition: all 0.3s ease;
+  transform: translateY(-0.2rem);
+}
+
+/* =============================================
+   SECCION ARRIBA (TITULO + BOTONES)
+   ============================================= */
+.arriba {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 75rem;
+  margin: 0 auto 2rem;
+  padding: 0 2rem;
+  box-sizing: border-box;
+}
+
+.Titulo-añadir a {
+  text-decoration: none;
+  color: var(--color-3-2-1);
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.Titulo-añadir a:hover {
+  color: var(--color-san-azul);
+  transition: all 0.3s ease;
+}
+
+.arriba h1 {
+  color: var(--color-san-azul);
+  margin: 0.3rem 0;
+}
+
+.arriba p {
+  color: var(--color-3-2-1);
+  margin: 0;
+}
+
+.añadir-boss {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: center;
+}
+
+.cancelar button,
+.guardar-equipo button {
+  display: flex;
+  appearance: none;
+  outline: none;
+  border-radius: 2rem;
+  border: 0.1rem solid var(--color-3);
+  padding: 0.7rem 1.2rem;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.guardar-equipo button {
+  background-color: var(--color-san-verde);
+  color: var(--color-1);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cancelar button {
+  color: var(--color-san-azul);
+  font-weight: 600;
+  background-color: var(--color-1);
+}
+
+.guardar-equipo button:hover {
+  transition: all 0.3s ease;
+  transform: translateY(-0.2rem);
+  background-color: var(--color-san-verde-2);
+}
+
+.cancelar button:hover {
+  transition: all 0.3s ease;
+  transform: translateY(-0.2rem);
+  background-color: var(--color-3-2);
+}
+
+/* =============================================
+   CONTENEDOR PRINCIPAL: INFO GENERAL + ASIGNACION
+   ============================================= */
+.info-asig-content {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2rem;
+  max-width: 75rem;
+  margin: 0 auto 2rem;
+  padding: 0 2rem;
+  box-sizing: border-box;
+  align-items: start;
+}
+
+/* =============================================
+   INFORMACION GENERAL
+   ============================================= */
+.Informacion-general {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.5rem;
+  background-color: var(--color-1);
+  border: 0.1rem solid var(--color-3);
+  padding: 2rem 2.5rem;
+  box-sizing: border-box;
+}
+
+.info {
+  border-bottom: 0.1rem solid var(--color-3);
+  padding-bottom: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.info h2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--color-san-azul);
+  white-space: nowrap;
+  margin: 0 0 0.5rem 0;
+}
+
+.content-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 2rem;
+  color: var(--color-san-azul);
+}
+
+.content-info label,
+.content-info input,
+.content-info select,
+.content-info option {
+  font-weight: 500;
+}
+
+.columna-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 1.2rem;
+}
+
+.columna-info label {
+  font-weight: 600;
+  color: var(--color-san-azul);
+  font-size: 0.9rem;
+}
+
+.columna-info input,
+.columna-info select {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 5rem;
+  border: 0.1rem solid var(--color-3);
+  background-color: var(--color-1);
+  padding: 0.55rem 0.9rem;
+  font-size: 0.9rem;
+  color: var(--color-san-azul);
+}
+
+.columna-info input::placeholder {
+  color: var(--color-8-baby);
+}
+
+.columna-info input:focus,
+.columna-info select:focus {
+  outline: none;
+  border: 0.1rem solid var(--color-san-azul-clar);
+  transition: all 0.3s ease;
+}
+
+.columna-info input:hover,
+.columna-info select:hover {
+  border: 0.1rem solid var(--color-san-azul-claro);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.columna-info input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.columna-info select {
+  appearance: none;
+  cursor: pointer;
+}
+
+.columna-info #Fecha-compra,
+#Estado-garantia {
+  color: var(--color-8-baby);
+}
+
+/* =============================================
+   ASIGNACION INICIAL
+   ============================================= */
+.Asig-inicial {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.5rem;
+  background-color: var(--color-1);
+  border: 0.1rem solid var(--color-3);
+  padding: 2rem;
+  min-width: 22rem;
+  width: 22rem;
+  box-sizing: border-box;
+  align-self: start;
+}
+
+.Titulo-asignacion {
+  border-bottom: 0.1rem solid var(--color-3);
+  padding-bottom: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.Titulo-asignacion h2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--color-san-azul);
+  white-space: nowrap;
+  margin: 0 0 0.5rem 0;
+}
+
+.columna-asigna {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1.2rem;
+}
+
+.columna-asigna label {
+  font-weight: 600;
+  color: var(--color-san-azul);
+  font-size: 0.9rem;
+}
+
+.columna-asigna input {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 2rem;
+  background-color: var(--color-1);
+  border: 0.1rem solid var(--color-3);
+  padding: 0.65rem 0.9rem;
+  font-size: 0.9rem;
+  color: var(--color-san-azul);
+}
+
+.columna-asigna input::placeholder {
+  color: var(--color-8-baby);
+}
+
+.columna-asigna input:hover {
+  border: 0.1rem solid var(--color-san-azul-claro);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.columna-asigna input:focus {
+  outline: none;
+  border: 0.1rem solid var(--color-san-azul-clar);
+  transition: all 0.3s ease;
+}
+
+/* =============================================
+   ESPECIFICACIONES TECNICAS
+   ============================================= */
+.Especificaciones-tecnicas {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.5rem;
+  border: 0.1rem solid var(--color-3);
+  background-color: var(--color-1);
+  padding: 2rem 2.5rem 3rem;
+  max-width: 75rem;
+  width: calc(100% - 4rem);
+  margin: 0 auto 4rem;
+  box-sizing: border-box;
+}
+
+.especifi {
+  border-bottom: 0.1rem solid var(--color-3);
+  padding-bottom: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.especifi h2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--color-san-azul);
+  white-space: nowrap;
+  margin: 0 0 0.5rem 0;
+}
+
+.content-espe {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0 3rem;
+  margin-top: 1.5rem;
+}
+
+.columna-espe {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  color: var(--color-san-azul);
+  margin-top: 1rem;
+}
+
+.columna-espe label {
+  font-weight: 600;
+  color: var(--color-san-azul);
+  font-size: 0.9rem;
+}
+
+.columna-espe input {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 5rem;
+  border: 0.1rem solid var(--color-3);
+  background-color: var(--color-1);
+  padding: 0.55rem 0.9rem;
+  font-size: 0.9rem;
+  color: var(--color-san-azul);
+}
+
+/* Eliminamos anchos fijos que desalineaban */
+.primera-columna-especi input,
+.segunda-columna-especi input,
+.tercera-columna-especi input {
+  width: 100%;
+}
+
+.columna-espe input::placeholder {
+  color: var(--color-8-baby);
+}
+
+.columna-espe input:hover {
+  border: 0.1rem solid var(--color-san-azul-claro);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.columna-espe input:focus {
+  outline: none;
+  border: 0.1rem solid var(--color-san-azul-clar);
+  transition: all 0.3s ease;
+}
+
+#Disponibilidad,
+#tipo_equipo {
+  color: var(--color-8-baby);
+}
+
+/* =============================================
+   VALIDACION DE INPUTS
+   ============================================= */
+.input-error {
+  border: 2px solid #ff4d4d !important;
+  background-color: #ffe6e6;
+}
+
+.mensaje-error {
+  color: #ff4d4d;
+  font-size: 12px;
+  margin-top: -6px;
+  display: block;
+  font-weight: bold;
+}
+
+/* =============================================
+   TABLET (max 1024px)
+   ============================================= */
+@media (max-width: 1024px) {
+  /* Header: ocultar título central en tablet pequeña */
+  .encabezado-añadir h3 {
+    font-size: 0.95rem;
+  }
+
+  /* Sección arriba: apilar título y botones */
+  .arriba {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 0 1.5rem;
+  }
+
+  .añadir-boss {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  /* Info + Asignación: apilar en columna */
+  .info-asig-content {
+    grid-template-columns: 1fr;
+    padding: 0 1.5rem;
+  }
+
+  /* Asignación: ancho completo */
+  .Asig-inicial {
+    width: 100%;
+    min-width: unset;
+  }
+
+  /* Especificaciones: 2 columnas en tablet */
+  .content-espe {
+    grid-template-columns: 1fr 1fr;
+    gap: 0 2rem;
+  }
+
+  .tercera-columna-especi {
+    grid-column: 1 / -1; /* ocupa toda la fila */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem 2rem;
+  }
+
+  .tercera-columna-especi label,
+  .tercera-columna-especi input {
+    width: 100%;
+  }
+
+  .Especificaciones-tecnicas {
+    width: calc(100% - 3rem);
+  }
+}
+
+/* =============================================
+   MÓVIL (max 640px)
+   ============================================= */
+@media (max-width: 640px) {
+  /* Header compacto */
+  .encabezado-añadir {
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+  }
+
+  .encabezado-añadir h3 {
+    font-size: 0.8rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 40%;
+  }
+
+  .logo {
+    height: 2.2rem;
+  }
+
+  /* Sección arriba */
+  .arriba {
+    padding: 0 1rem;
+    gap: 0.8rem;
+  }
+
+  .arriba h1 {
+    font-size: 1.5rem;
+  }
+
+  .arriba p {
+    font-size: 0.85rem;
+  }
+
+  .añadir-boss {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .cancelar button,
+  .guardar-equipo button {
+    font-size: 0.82rem;
+    padding: 0.6rem 1rem;
+  }
+
+  /* Info + Asignación: 1 columna */
+  .info-asig-content {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+    gap: 1.2rem;
+  }
+
+  /* Info general: 1 columna en móvil */
+  .content-info {
+    grid-template-columns: 1fr;
+  }
+
+  .Informacion-general {
+    padding: 1.5rem 1.2rem;
+    border-radius: 1rem;
+  }
+
+  /* Asignación */
+  .Asig-inicial {
+    width: 100%;
+    min-width: unset;
+    padding: 1.5rem 1.2rem;
+    border-radius: 1rem;
+  }
+
+  /* Especificaciones: 1 columna en móvil */
+  .Especificaciones-tecnicas {
+    width: calc(100% - 2rem);
+    padding: 1.5rem 1.2rem 2rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+  }
+
+  .content-espe {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .tercera-columna-especi {
+    grid-column: auto;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Inputs más fáciles de tocar en móvil */
+  .columna-info input,
+  .columna-info select,
+  .columna-asigna input,
+  .columna-espe input {
+    padding: 0.75rem 1rem;
+    font-size: 1rem; /* evita zoom automático en iOS */
+  }
+}
+.toast-detalle {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background-color: #18375c;
+  color: #fff;
+  padding: 0.9rem 1.5rem;
+  border-radius: 1rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 20px #00000033;
+  z-index: 9999;
+  animation: fadeInUp 0.3s ease;
+}
+
+.toast-error {
+  background-color: #ee4141;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
